@@ -177,6 +177,7 @@ Models. _Globerson et al._ 2023. [[Paper](https://arxiv.org/abs/2304.14767)]
 1. Beyond Factuality: A Comprehensive Evaluation of Large Language Models as Knowledge Generators. _Chen et al._ 2023. [[Paper](https://arxiv.org/abs/2310.07289)]
 1. Teaching language models to support answers with verified quotes. _Menick et al._ 2022. [[Paper](https://arxiv.org/abs/2203.11147)]
 1.   DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness. _Bhatnagar et al._ arXiv 2025. [[Paper](https://arxiv.org/abs/2601.14210)]
+1.  Over-Searching in Search-Augmented Large Language Models. _Xie et al._ EACL 2026. [[Paper](https://aclanthology.org/2026.eacl-long.361/)]
 
 ### Evaluating Domain-specific Factuality
 
