@@ -32,15 +32,17 @@ Models. _Globerson et al._ 2023. [[Paper](https://arxiv.org/abs/2304.14767)]
 1. Journey to the Center of the Knowledge Neurons: Discoveries of Language-Independent Knowledge Neurons and Degenerate Knowledge Neurons. _Chen et al._ 2023. [[Paper](https://arxiv.org/abs/2308.13198)]
 1. A rigorous study of integrated gradients method and extensions to internal neuron attributions. _Lundstrom et al._ 2022. [[Paper](https://arxiv.org/abs/2202.11912)]
 
+
 ### Knowledge Awareness
 
-1.  CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing. _Gou et al._ 2023. [[Paper](https://arxiv.org/abs/2305.11738)]
-1.  Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation. _Ren et al._ 2023. [[Paper](https://arxiv.org/abs/2307.11019)]
-1.  Do Large Language Models Know What They Don't Know?. _Yin et al._ 2023. [[Paper](https://doi.org/10.18653/v1/2023.findings-acl.551)]
-1.  A Survey on In-context Learning. _Dong et al._ 2023. [[Paper](https://arxiv.org/abs/2301.00234)]
-1.  Language Models (Mostly) Know What They Know. _Kadavath et al._ 2022. [[Paper](https://arxiv.org/abs/2207.05221)]
-1.   The internal state of an llm knows when its lying. _Azaria et al._ 2023. [[Paper](https://arxiv.org/abs/2304.13734)]
-1.   DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness. _Bhatnagar et al._ arXiv 2025. [[Paper](https://arxiv.org/abs/2601.14210)]
+1. CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing. _Gou et al._ 2023. [[Paper](https://arxiv.org/abs/2305.11738)]
+1. Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation. _Ren et al._ 2023. [[Paper](https://arxiv.org/abs/2307.11019)]
+1. Do Large Language Models Know What They Don't Know?. _Yin et al._ 2023. [[Paper](https://doi.org/10.18653/v1/2023.findings-acl.551)]
+1. A Survey on In-context Learning. _Dong et al._ 2023. [[Paper](https://arxiv.org/abs/2301.00234)]
+1. Language Models (Mostly) Know What They Know. _Kadavath et al._ 2022. [[Paper](https://arxiv.org/abs/2207.05221)]
+1. The internal state of an llm knows when its lying. _Azaria et al._ 2023. [[Paper](https://arxiv.org/abs/2304.13734)]
+1. DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness. _Bhatnagar et al._ arXiv 2025. [[Paper](https://arxiv.org/abs/2601.14210)]
+1. The Trilemma of Truth in Large Language Models. _Savcisens et al._ EMNLP 2026. [[Paper](https://aclanthology.org/2026.emnlp-main.7/)] [[GitHub](https://github.com/carlomarxdk/trilemma-of-truth)]
 
 
 ### Parametric Knowledge vs Retrieved Knowledge
@@ -178,6 +180,7 @@ Models. _Globerson et al._ 2023. [[Paper](https://arxiv.org/abs/2304.14767)]
 1. Teaching language models to support answers with verified quotes. _Menick et al._ 2022. [[Paper](https://arxiv.org/abs/2203.11147)]
 1.   DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness. _Bhatnagar et al._ arXiv 2025. [[Paper](https://arxiv.org/abs/2601.14210)]
 1.  Over-Searching in Search-Augmented Large Language Models. _Xie et al._ EACL 2026. [[Paper](https://aclanthology.org/2026.eacl-long.361/)]
+1. Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models. *Savcisens et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2612.12407)] [[GitHub](https://github.com/carlomarxdk/argument-strength-at-scale)] [[Demo](https://savcisens.com/argstr/)]
 
 ### Evaluating Domain-specific Factuality
 
